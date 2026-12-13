@@ -1,13 +1,13 @@
 {% set name = "kim-property" %}
-{% set version = "2.7.0" %}
+{% set version = "2.7.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 4dec677ee50815d9c34dab4fba97c7cb67f9d7b47c46cfecb8d9a01fe785648a
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 5e3e49d017e310695ae14965f1628838832de2a383568d35a8b312cba969f81c
 
 build:
   noarch: python
